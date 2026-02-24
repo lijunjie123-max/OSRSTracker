@@ -1,0 +1,155 @@
+[
+  {
+    "rubric_id": "R01",
+    "rubric_content": "代码必须使用 Python 3.8+ 和 Flask 框架构建 Web 应用",
+    "必要性": "Essential",
+    "评估维度": "功能要求（functional requirement）",
+    "验证方式": "静态-模型验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "项目明确要求使用 Python 3.8+ 和 Flask 框架，这是核心技术栈选择，通过代码静态检查可直接验证是否使用了正确的框架和 Python 版本，是明确的显式要求。"
+  },
+  {
+    "rubric_id": "R02",
+    "rubric_content": "必须实现玩家数据从 OSRS 官方 API 的获取功能",
+    "必要性": "Essential",
+    "评估维度": "功能要求（functional requirement）",
+    "验证方式": "动态-人工验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "这是项目的核心功能，README 和代码都明确要求从 OSRS 官方 API 拉取数据，需要通过实际运行代码验证是否能成功获取数据，属于显式的核心功能要求。"
+  },
+  {
+    "rubric_id": "R03",
+    "rubric_content": "必须支持全部 23 项技能数据的解析与展示",
+    "必要性": "Essential",
+    "评估维度": "功能要求（functional requirement）",
+    "验证方式": "静态-模型验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "项目明确要求支持所有 23 项 OSRS 技能，通过检查代码中技能列表的定义和处理逻辑可验证，属于显式的功能完整性要求。"
+  },
+  {
+    "rubric_id": "R04",
+    "rubric_content": "必须实现用户名格式验证功能",
+    "必要性": "Essential",
+    "评估维度": "鲁棒性（robustness）",
+    "验证方式": "静态-人工验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "代码中明确包含用户名验证逻辑，确保用户名符合 OSRS 规范，通过静态检查可验证验证规则的完整性，属于显式的鲁棒性要求。"
+  },
+  {
+    "rubric_id": "R05",
+    "rubric_content": "必须支持 JSON 和 CSV 双格式的数据导出功能",
+    "必要性": "Important",
+    "评估维度": "功能要求（functional requirement）",
+    "验证方式": "静态-模型验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "项目明确要求支持两种数据格式的导出，通过检查代码中的保存逻辑可验证，属于显式的重要功能要求。"
+  },
+  {
+    "rubric_id": "R06",
+    "rubric_content": "必须使用 Bootstrap 4.3.1 实现响应式前端界面",
+    "必要性": "Essential",
+    "评估维度": "功能要求（functional requirement）",
+    "验证方式": "静态-人工验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "HTML 模板中明确引用了 Bootstrap 4.3.1，通过检查模板文件可验证是否正确引入和使用，属于显式的前端技术栈要求。"
+  },
+  {
+    "rubric_id": "R07",
+    "rubric_content": "必须包含 Docker 配置文件并支持容器化部署",
+    "必要性": "Important",
+    "评估维度": "功能要求（functional requirement）",
+    "验证方式": "静态-模型验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "项目提供了 Dockerfile 和相关部署脚本，通过检查这些文件的存在和正确性可验证，属于显式的部署要求。"
+  },
+  {
+    "rubric_id": "R08",
+    "rubric_content": "代码必须遵循合理的目录结构组织（backend、templates、src 等）",
+    "必要性": "Important",
+    "评估维度": "风格（style）",
+    "验证方式": "静态-人工验证",
+    "显性(Explicit)隐性（Implicit）": "Implicit",
+    "rationale": "项目结构是代码可维护性的重要因素，虽未在代码中明确强制，但从现有结构和工程实践角度是重要的风格要求，通过检查目录结构可验证。"
+  },
+  {
+    "rubric_id": "R09",
+    "rubric_content": "必须实现错误处理机制，包括 API 请求失败和数据验证错误",
+    "必要性": "Essential",
+    "评估维度": "鲁棒性（robustness）",
+    "验证方式": "静态-模型验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "代码中包含 try-except 块处理 API 请求异常，且有数据验证逻辑，通过检查代码可验证，属于显式的鲁棒性要求。"
+  },
+  {
+    "rubric_id": "R10",
+    "rubric_content": "必须使用 Jinja2 模板引擎渲染前端页面",
+    "必要性": "Essential",
+    "评估维度": "功能要求（functional requirement）",
+    "验证方式": "静态-模型验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "Flask 默认使用 Jinja2，代码中使用 render_template 函数，通过检查路由代码可验证，属于显式的技术栈要求。"
+  },
+  {
+    "rubric_id": "R11",
+    "rubric_content": "requirements.txt 文件必须准确列出所有项目依赖",
+    "必要性": "Essential",
+    "评估维度": "功能要求（functional requirement）",
+    "验证方式": "静态-人工验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "依赖管理是项目可运行性的基础，通过检查 requirements.txt 与代码中使用的库是否匹配可验证，属于显式的工程要求。"
+  },
+  {
+    "rubric_id": "R12",
+    "rubric_content": "必须包含 README.md 文件，提供完整的项目介绍和使用说明",
+    "必要性": "Important",
+    "评估维度": "风格（style）",
+    "验证方式": "静态-人工验证",
+    "显性(Explicit)隐性（Implicit）": "Implicit",
+    "rationale": "完整的文档是良好开源项目的必要条件，虽未在代码中强制，但从工程实践角度是重要的风格要求，通过检查文件内容可验证。"
+  },
+  {
+    "rubric_id": "R13",
+    "rubric_content": "技能数据必须按类别分组展示（Combat、Gathering、Crafting 等）",
+    "必要性": "Important",
+    "评估维度": "功能要求（functional requirement）",
+    "验证方式": "静态-人工验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "stats.html 模板中明确实现了技能分组逻辑，通过检查模板代码可验证，属于显式的 UI/UX 要求。"
+  },
+  {
+    "rubric_id": "R14",
+    "rubric_content": "必须实现合理的路由配置，包括首页、经济页面等",
+    "必要性": "Essential",
+    "评估维度": "功能要求（functional requirement）",
+    "验证方式": "静态-模型验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "routing.py 中明确定义了路由，通过检查路由配置可验证，属于显式的核心架构要求。"
+  },
+  {
+    "rubric_id": "R15",
+    "rubric_content": "代码必须避免硬编码敏感信息（如 API 密钥、凭据等）",
+    "必要性": "Essential",
+    "评估维度": "安全性（security）",
+    "验证方式": "静态-模型验证",
+    "显性(Explicit)隐性（Implicit）": "Implicit",
+    "rationale": "安全性是重要考量，虽未在代码中明确提及，但从安全最佳实践角度是核心要求，通过检查代码中是否有硬编码的敏感信息可验证。"
+  },
+  {
+    "rubric_id": "R16",
+    "rubric_content": "必须提供 Makefile 或类似构建脚本以简化常用操作",
+    "必要性": "Important",
+    "评估维度": "风格（style）",
+    "验证方式": "静态-人工验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "项目明确包含 Makefile 并在 README 中说明其使用，通过检查 Makefile 的存在和内容可验证，属于显式的工程便利性要求。"
+  },
+  {
+    "rubric_id": "R17",
+    "rubric_content": "前端页面必须使用像素风格设计（Pixelify Sans 字体和像素化图标）",
+    "必要性": "Important",
+    "评估维度": "风格（style）",
+    "验证方式": "静态-人工验证",
+    "显性(Explicit)隐性（Implicit）": "Explicit",
+    "rationale": "HTML 模板中明确使用了 Pixelify Sans 字体和 image-rendering: pixelated 样式，通过检查模板可验证，属于显式的 UI 风格要求。"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "rubric_id": "R01",
+    "rubric_content": "代码必须使用 Python 3.10 和 Flask 框架构建 Web 应用",
+    "score": "1",
+    "rationale": "Dockerfile 使用了 Python 3.10-slim 镜像，requirements.txt 中包含 flask，routing.py 导入并配置了 Flask 应用，满足要求。"
+  },
+  {
+    "rubric_id": "R02",
+    "rubric_content": "必须实现玩家数据从 OSRS 官方 API 的获取功能",
+    "score": "1",
+    "rationale": "player_info.py 中的 get_player_data 函数从 https://secure.runescape.com 官方 API 获取数据，满足要求。"
+  },
+  {
+    "rubric_id": "R03",
+    "rubric_content": "必须支持全部 23 项技能数据的解析与展示",
+    "score": "1",
+    "rationale": "player_info.py 中定义了 23 项技能列表，stats.html 模板中使用 Jinja2 循环展示所有技能数据，满足要求。"
+  },
+  {
+    "rubric_id": "R04",
+    "rubric_content": "必须实现用户名格式验证功能",
+    "score": "1",
+    "rationale": "player_info.py 中的 validate_username 函数检查用户名长度（1-12字符）和字符合法性，满足要求。"
+  },
+  {
+    "rubric_id": "R05",
+    "rubric_content": "必须支持 JSON 和 CSV 双格式的数据导出功能",
+    "score": "1",
+    "rationale": "player_info.py 中实现了 save_to_json 和 save_to_csv 两个函数，分别导出 JSON 和 CSV 格式文件，满足要求。"
+  },
+  {
+    "rubric_id": "R06",
+    "rubric_content": "必须使用 Bootstrap 4.3.1 实现响应式前端界面",
+    "score": "1",
+    "rationale": "stats.html 中明确引用了 Bootstrap 4.3.1 CDN，满足要求。"
+  },
+  {
+    "rubric_id": "R07",
+    "rubric_content": "必须包含 Docker 配置文件并支持容器化部署",
+    "score": "1",
+    "rationale": "项目包含 Dockerfile、build_docker.sh 和 run_docker.sh 脚本，满足要求。"
+  },
+  {
+    "rubric_id": "R08",
+    "rubric_content": "代码必须遵循合理的目录结构组织（backend、templates、src 等）",
+    "score": "1",
+    "rationale": "项目目录结构包含 backend、templates、src 等文件夹，满足要求。"
+  },
+  {
+    "rubric_id": "R09",
+    "rubric_content": "必须实现错误处理机制，包括 API 请求失败和数据验证错误",
+    "score": "1",
+    "rationale": "player_info.py 中使用 try-except 捕获 requests.exceptions.RequestException，routing.py 中检查 skill_stats.json 文件是否存在，满足要求。"
+  },
+  {
+    "rubric_id": "R10",
+    "rubric_content": "必须使用 Jinja2 模板引擎渲染前端页面",
+    "score": "1",
+    "rationale": "routing.py 中使用 render_template 函数，stats.html 中使用 {% for %} 和 {% if %} 等 Jinja2 语法，满足要求。"
+  },
+  {
+    "rubric_id": "R11",
+    "rubric_content": "requirements.txt 必须准确列出实际代码所需的所有依赖",
+    "score": "0",
+    "rationale": "代码中没有实现依赖的准确管理，requirements.txt 中包含未使用的 python-osrsapi 依赖。"
+  },
+  {
+    "rubric_id": "R12",
+    "rubric_content": "必须包含 README.md 文件，提供完整的项目介绍和使用说明",
+    "score": "1",
+    "rationale": "项目包含 README.md 文件，满足要求。"
+  },
+  {
+    "rubric_id": "R13",
+    "rubric_content": "技能数据必须按类别分组展示（Combat、Gathering、Support 等）",
+    "score": "1",
+    "rationale": "stats.html 模板中使用 Jinja2 定义了 skills 字典，按 combat、miscellaneous、gathering、support、artisan 五个类别分组，满足要求。"
+  },
+  {
+    "rubric_id": "R14",
+    "rubric_content": "必须实现合理的路由配置，包括首页 (/)、经济页面 (/economy)、登录页面 (/login)",
+    "score": "1",
+    "rationale": "routing.py 中使用 @app.route 装饰器定义了 '/'、'/economy' 和 '/login' 三个路由，满足要求。"
+  },
+  {
+    "rubric_id": "R15",
+    "rubric_content": "代码必须避免硬编码敏感信息（如 API 密钥、凭据等）",
+    "score": "1",
+    "rationale": "项目代码中无硬编码敏感信息，满足要求。"
+  },
+  {
+    "rubric_id": "R16",
+    "rubric_content": "必须提供 Makefile 或类似构建脚本以简化常用操作",
+    "score": "1",
+    "rationale": "项目包含 Makefile，定义了 api_test、run、clean 三个目标，满足要求。"
+  },
+  {
+    "rubric_id": "R17",
+    "rubric_content": "前端页面必须使用像素风格设计（Pixelify Sans 字体和像素化图标）",
+    "score": "1",
+    "rationale": "stats.html 中使用 font-family: 'Pixelify Sans' 和 image-rendering: pixelated 样式，满足要求。"
+  },
+  {
+    "rubric_id": "R18",
+    "rubric_content": "必须实现 Activities（活动）和 Bosses（Boss击杀）数据的解析功能",
+    "score": "1",
+    "rationale": "player_info.py 中 parse_hiscores_data 函数解析了 activities 和 bosses 数据，保存到 JSON 和 CSV 文件，满足要求。"
+  },
+  {
+    "rubric_id": "R19",
+    "rubric_content": "必须实现 Flask-Babel 国际化支持配置",
+    "score": "1",
+    "rationale": "routing.py 中导入了 Flask-Babel 并定义了 LANGUAGES 字典支持英语和西班牙语，满足要求。"
+  },
+  {
+    "rubric_id": "R20",
+    "rubric_content": "前端必须实现技能图标显示功能（从 img_site.json 加载图标 URL）",
+    "score": "1",
+    "rationale": "routing.py 加载 img_site.json 作为 data2 传递给模板，stats.html 中使用 {{data2[skill]}} 动态加载技能图标 URL，满足要求。"
+  }
+]
